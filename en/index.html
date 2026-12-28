@@ -1,0 +1,2783 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#00A99B" />
+  <title>Mehrafarin Artists Foundation | Mehrafarin Artists Foundation</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#C5A572',
+            turquoise: '#00A99B',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Vazirmatn is self-hosted: see @font-face in style.css -->
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="../static/css/style.css" />
+
+  
+</head>
+<body class="antialiased">
+  
+  <!-- NAVBAR -->
+  <header id="navbar" class="site-header">
+    <div class="site-header-inner">
+      <!-- Right: logo -->
+      <a href="#home" class="site-logo">
+        <span class="site-logo-mark">
+          <img loading="lazy" src="../static/images/logo.png" alt="لوگو بنیاد مهرآفرین" />
+        </span>
+        <span class="site-logo-text">
+          <span class="site-logo-title">Mehrafarin Artists Foundation</span>
+          <span class="site-logo-sub">Mehrafarin Artists Foundation</span>
+        </span>
+      </a>
+
+      <!-- Center: ordered modules -->
+      <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#board">Board</a>
+        <a href="#services">Executive Arms</a>
+        <a href="#goals">Goals &amp; Programs</a>
+        <a href="#ambassadors">Ambassadors</a>
+        <a href="#representatives">Branches</a>
+        <a href="#news">News</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#departments">Departments</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Left: language + CTA + mobile toggle -->
+      <div class="site-header-actions">
+        <div class="lang-switch" id="langSwitch">
+          <button type="button" class="lang-switch-btn" id="langSwitchBtn" aria-label="Language" aria-controls="langSwitchPanel" aria-expanded="false">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
+            <span class="lang-current-label">EN</span>
+            <svg class="lang-chevron" width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="lang-switch-panel" id="langSwitchPanel">
+            <a href="../index.html" lang="fa" hreflang="fa" class="lang-option ">فارسی</a>
+            <a href="../ar/index.html" lang="ar" hreflang="ar" class="lang-option ">العربية</a>
+            <a href="../en/index.html" lang="en" hreflang="en" class="lang-option active">English</a>
+          </div>
+        </div>
+        <button type="button" class="site-burger" id="menuBtn" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="site-mobile" id="mobileMenu">
+      <div class="site-mobile-langs">
+        <a href="../index.html" lang="fa" hreflang="fa" class="">فارسی</a>
+        <a href="../ar/index.html" lang="ar" hreflang="ar" class="">العربية</a>
+        <a href="../en/index.html" lang="en" hreflang="en" class="active">English</a>
+      </div>
+      <div class="site-mobile-grid">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#board">Board</a>
+        <a href="#services">Executive Arms</a>
+        <a href="#goals">Goals &amp; Programs</a>
+        <a href="#ambassadors">Ambassadors</a>
+        <a href="#representatives">Branches</a>
+        <a href="#news">News</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#departments">Departments</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative min-h-screen flex items-center pt-20 hero-bg">
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-shapes" aria-hidden="true">
+      <span class="star gold" style="top:17%;left:13%;--delay:1s;"></span>
+      <span class="star" style="top:70%;left:4%;--delay:2s;"></span>
+      <span class="star gold" style="top:88%;left:27%;--delay:1.5s;"></span>
+      <span class="star" style="top:12%;left:44%;--delay:.6s;"></span>
+      <span class="star gold" style="top:66%;left:51%;--delay:1.2s;"></span>
+      <span class="star" style="top:82%;left:76%;--delay:2s;"></span>
+      <span class="star gold" style="top:32%;left:96%;--delay:.8s;"></span>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 relative z-10 hero-inner">
+      <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20 hero-layout">
+        <div class="flex-1 text-center lg:text-right order-2 lg:order-1 hero-copy">
+          <h1 class="hero-title text-white mb-4">
+            <span class="hero-title-kicker">Artists Foundation</span>
+            <span class="hero-title-name">Mehrafarin</span>
+          </h1>
+          <p class="hero-tagline">Support, empowerment and developing the art economy</p>
+          <p class="hero-description">A non-governmental, non-profit, non-political and voluntary civil society foundation supporting and empowering the arts and culture community.</p>
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-10 hero-actions">
+            <a href="#about" class="inline-flex items-center gap-2 px-8 py-3.5 btn-gold font-bold rounded-full text-sm">
+              Learn about the foundation
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 px-8 py-3.5 font-bold rounded-full text-sm text-white border-2 border-white/50 hover:bg-white/10 transition">Join Us</a>
+          </div>
+          <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 hero-facts">
+            <span class="px-4 py-1.5 text-xs font-medium rounded-full chip-turquoise">Non-governmental</span>
+            <span class="px-4 py-1.5 text-xs font-medium rounded-full chip-turquoise">Non-profit</span>
+            <span class="px-4 py-1.5 text-xs font-medium rounded-full chip-turquoise">Non-political</span>
+            <span class="px-4 py-1.5 text-xs font-medium rounded-full chip-gold">Voluntary</span>
+          </div>
+        </div>
+        <div class="flex-shrink-0 order-1 lg:order-2 hero-display">
+          <div class="hero-art hero-art--orb">
+            
+            <div class="hero-orb-wrap">
+              <div class="hero-ball" role="img" aria-label="لوگو بنیاد هنرمندان مهرآفرین">
+                <div class="hero-ball-glow" aria-hidden="true"></div>
+                <div class="hero-ball-floor" aria-hidden="true"></div>
+                <img class="hero-sphere-fallback" src="../static/images/logo-on-sphere.png" alt="" width="1024" height="1024" fetchpriority="high" draggable="false" />
+                <canvas class="hero-sphere-canvas" aria-hidden="true"
+                        data-logo="../static/images/sphere-logo.jpg"
+                        data-emblem="../static/images/sphere-emblem.jpg"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-24 lg:py-32 section-white relative about-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 fade-up section-heading">
+        <div class="ornament mx-auto mb-5"></div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3" style="color: #1A1A1A;">About the Foundation</h2>
+        <p class="text-gray-500 max-w-xl mx-auto">Identity, mission and approach of Mehrafarin Artists Foundation</p>
+      </div>
+
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+      <div class="about-cards fade-up" id="aboutCards" role="list">
+        <!-- هویت بنیاد -->
+        <article class="about-card about-card--identity" data-card="identity" role="listitem" tabindex="0" aria-expanded="false">
+          <div class="about-card__accent"></div>
+          
+          <div class="about-card__inner">
+            <div class="about-card__header">
+              <div class="about-card__icon">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <h3 class="about-card__title">Our Identity</h3>
+            </div>
+            <div class="about-card__summary">
+              <p>Mehrafarin Artists Foundation is a non-governmental, non-profit, non-political and voluntary civil society organization established to suppo…</p>
+            </div>
+            <div class="about-card__body">
+              
+              <p>Mehrafarin Artists Foundation is a non-governmental, non-profit, non-political and voluntary civil society organization established to support and empower the arts and culture community.</p>
+              
+            </div>
+            <span class="about-card__hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></svg>
+              View details
+            </span>
+            <span class="about-card__close-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
+              Close
+            </span>
+          </div>
+        </article>
+
+        <!-- رسالت بنیاد -->
+        <article class="about-card about-card--mission" data-card="mission" role="listitem" tabindex="0" aria-expanded="false">
+          <div class="about-card__accent"></div>
+          
+          <div class="about-card__inner">
+            <div class="about-card__header">
+              <div class="about-card__icon">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <h3 class="about-card__title">Our Mission</h3>
+            </div>
+            <div class="about-card__summary">
+              <p>The foundation&#39;s mission is to create a sustainable, transparent and effective path for supporting artists, empowerment, art econo…</p>
+            </div>
+            <div class="about-card__body">
+              <p class="mb-4">The foundation&#39;s mission is to create a sustainable, transparent and effective path for supporting artists, empowerment, art economy development and social responsibility.</p>
+              
+              <div class="about-card__note">
+                <p>We believe art is a shared language and supporting artists is an investment in the future of culture and society.</p>
+              </div>
+              
+            </div>
+            <span class="about-card__hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></svg>
+              View details
+            </span>
+            <span class="about-card__close-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
+              Close
+            </span>
+          </div>
+        </article>
+
+        <!-- رویکرد بنیاد -->
+        <article class="about-card about-card--approach" data-card="approach" role="listitem" tabindex="0" aria-expanded="false">
+          <div class="about-card__accent"></div>
+          
+          <div class="about-card__inner">
+            <div class="about-card__header">
+              <div class="about-card__icon">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <h3 class="about-card__title">Our Approach</h3>
+            </div>
+            <div class="about-card__summary">
+              <p>The foundation&#39;s approach is participatory, gradual and based on the real needs and capacities of the artistic community.</p>
+            </div>
+            <div class="about-card__body">
+              <p>The foundation&#39;s approach is participatory, gradual and based on the real needs and capacities of the artistic community.</p>
+            </div>
+            <span class="about-card__hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></svg>
+              View details
+            </span>
+            <span class="about-card__close-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
+              Close
+            </span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+<section id="board" class="uorg-section py-20 lg:py-28 relative overflow-hidden">
+    <div class="uorg-bg" aria-hidden="true"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-12 fade-up section-heading">
+        <div class="uorg-badge">Board</div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3" style="color:#1A1A1A;">Board &amp; Organization</h2>
+        <p class="text-gray-500 max-w-lg mx-auto">From the board to the CEO and executive structure</p>
+        <div class="uorg-title-line mx-auto mt-5"></div>
+      </div>
+
+      <div class="uorg fade-up">
+        
+        
+        <div class="uorg-row uorg-row-board">
+          
+          <article class="uorg-card uorg-card-ceo-board has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/4ef93354ae5c858780c96394.jpg"
+                      data-portrait-name="Mohsen Zare Ashkezari"
+                      data-portrait-role="CEO and Board Member"
+                      aria-label="Mohsen Zare Ashkezari">
+                <img src="../static/uploads/board/4ef93354ae5c858780c96394.jpg" alt="Mohsen Zare Ashkezari" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Mohsen Zare Ashkezari</h3>
+            <p class="uorg-role">CEO and Board Member</p>
+          </article>
+          
+          <article class="uorg-card uorg-card-chair has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/58b05e067833db5dca390e84.jpg"
+                      data-portrait-name="Mohammad Hossein Latifi"
+                      data-portrait-role="Chair of the Board"
+                      aria-label="Mohammad Hossein Latifi">
+                <img src="../static/uploads/board/58b05e067833db5dca390e84.jpg" alt="Mohammad Hossein Latifi" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Mohammad Hossein Latifi</h3>
+            <p class="uorg-role">Chair of the Board</p>
+          </article>
+          
+          <article class="uorg-card  has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/1515dee580dde4cf8aa466c4.jpg"
+                      data-portrait-name="Farhad Ghaemian"
+                      data-portrait-role="Vice Chair of the Board"
+                      aria-label="Farhad Ghaemian">
+                <img src="../static/uploads/board/1515dee580dde4cf8aa466c4.jpg" alt="Farhad Ghaemian" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Farhad Ghaemian</h3>
+            <p class="uorg-role">Vice Chair of the Board</p>
+          </article>
+          
+          <article class="uorg-card  has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/27cc8b31bb0bea31a99ed97d.jpg"
+                      data-portrait-name="Hossein Mosafer Astaneh"
+                      data-portrait-role="Treasurer and Board Member"
+                      aria-label="Hossein Mosafer Astaneh">
+                <img src="../static/uploads/board/27cc8b31bb0bea31a99ed97d.jpg" alt="Hossein Mosafer Astaneh" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Hossein Mosafer Astaneh</h3>
+            <p class="uorg-role">Treasurer and Board Member</p>
+          </article>
+          
+          <article class="uorg-card  has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/802b33b737b3089b57a9c3f6.jpg"
+                      data-portrait-name="Nasrin Moghanloo"
+                      data-portrait-role="Board Member"
+                      aria-label="Nasrin Moghanloo">
+                <img src="../static/uploads/board/802b33b737b3089b57a9c3f6.jpg" alt="Nasrin Moghanloo" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Nasrin Moghanloo</h3>
+            <p class="uorg-role">Board Member</p>
+          </article>
+          
+          <article class="uorg-card  has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/75ff71fda0a1b568225dd698.jpg"
+                      data-portrait-name="Hamed Mohsenpour"
+                      data-portrait-role="Inspector"
+                      aria-label="Hamed Mohsenpour">
+                <img src="../static/uploads/board/75ff71fda0a1b568225dd698.jpg" alt="Hamed Mohsenpour" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Hamed Mohsenpour</h3>
+            <p class="uorg-role">Inspector</p>
+          </article>
+          
+          <article class="uorg-card uorg-card-sm has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/31658b2508f5140b39db660e.jpg"
+                      data-portrait-name="Alireza Haghighi Gharib"
+                      data-portrait-role="Inspector"
+                      aria-label="Alireza Haghighi Gharib">
+                <img src="../static/uploads/board/31658b2508f5140b39db660e.jpg" alt="Alireza Haghighi Gharib" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Alireza Haghighi Gharib</h3>
+            <p class="uorg-role">Inspector</p>
+          </article>
+          
+          <article class="uorg-card uorg-card-sm has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/fa9dee10c73c63781675f855.jpg"
+                      data-portrait-name="Mohammad Mehdi Parizad"
+                      data-portrait-role="Inspector"
+                      aria-label="Mohammad Mehdi Parizad">
+                <img src="../static/uploads/board/fa9dee10c73c63781675f855.jpg" alt="Mohammad Mehdi Parizad" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Mohammad Mehdi Parizad</h3>
+            <p class="uorg-role">Inspector</p>
+          </article>
+          
+          <article class="uorg-card uorg-card-xs has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/c281e670de3d9830b30ae7ba.jpg"
+                      data-portrait-name="Babak Zarrin"
+                      data-portrait-role="Alternate Member"
+                      aria-label="Babak Zarrin">
+                <img src="../static/uploads/board/c281e670de3d9830b30ae7ba.jpg" alt="Babak Zarrin" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Babak Zarrin</h3>
+            <p class="uorg-role">Alternate Member</p>
+          </article>
+          
+          <article class="uorg-card uorg-card-xs has-photo">
+            <div class="uorg-ring">
+              
+              <button type="button"
+                      class="uorg-avatar uorg-avatar--photo js-portrait-open"
+                      data-portrait-src="../static/uploads/board/00a5a74569d4f0aa56b37209.jpg"
+                      data-portrait-name="Hamed Angha"
+                      data-portrait-role="Alternate Member"
+                      aria-label="Hamed Angha">
+                <img src="../static/uploads/board/00a5a74569d4f0aa56b37209.jpg" alt="Hamed Angha" loading="lazy" decoding="async" />
+                <span class="uorg-avatar-zoom" aria-hidden="true">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-3.5-3.5M11 8v6M8 11h6"/></svg>
+                </span>
+              </button>
+              
+            </div>
+            <h3 class="uorg-name">Hamed Angha</h3>
+            <p class="uorg-role">Alternate Member</p>
+          </article>
+          
+        </div>
+        
+
+        
+        
+        <div class="uorg-expand-wrap">
+          <button type="button" class="uorg-expand-btn" id="uorgExpandBtn" aria-expanded="false" aria-controls="uorgTeamPanel">
+            <span class="uorg-expand-icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </span>
+            <span class="uorg-expand-label">Show executive structure &amp; deputies</span>
+            <span class="uorg-expand-hint">Vice CEO, advisors &amp; deputy offices</span>
+          </button>
+        </div>
+
+        <div class="uorg-team-panel" id="uorgTeamPanel" hidden>
+          <div class="uorg-team-inner">
+            <div class="org-chart" dir="rtl">
+
+              
+              
+              
+              
+              <div class="org-level org-level-ceo org-reveal" style="--org-delay: 0s">
+                <div class="org-box org-box-ceo">
+                  
+                  <img class="org-avatar" src="../static/uploads/board/4ef93354ae5c858780c96394.jpg" alt="" loading="lazy" />
+                  
+                  <div class="org-box-text">
+                    <div class="org-title">CEO</div>
+                    <div class="org-person">Mohsen Zare Ashkezari</div>
+                  </div>
+                </div>
+              </div>
+              <div class="org-vline org-vline-ceo org-reveal" style="--org-delay: 0.08s" aria-hidden="true"></div>
+              
+
+              
+              <div class="org-level org-level-mid org-reveal" style="--org-delay: 0.16s">
+                <div class="org-mid-cluster">
+                  
+                  <div class="org-node org-node-vice">
+                    <div class="org-box org-box-primary">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Vice CEO</div>
+                        
+                      </div>
+                    </div>
+                    
+                    
+                    <div class="org-vline org-vline-main org-reveal" style="--org-delay: 0.28s" aria-hidden="true"></div>
+                    
+                  </div>
+                  
+
+                  
+                  <div class="org-side-branch org-reveal" style="--org-delay: 0.22s" aria-hidden="true"></div>
+                  <div class="org-node org-node-advisor">
+                    
+                    <div class="org-box org-box-side">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Advisors</div>
+                        
+                      </div>
+                    </div>
+                    
+                  </div>
+                  
+                </div>
+              </div>
+
+              
+              
+
+              <div class="org-level org-level-deps org-reveal" style="--org-delay: 0.36s">
+                <div class="org-deps-rail" aria-hidden="true"></div>
+                <div class="org-deps-row">
+                  
+                  <div class="org-dep-col has-kids">
+                    <div class="org-drop" aria-hidden="true"></div>
+                    <div class="org-box org-box-dep">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Deputy for Executive Affairs &amp; Coordination</div>
+                        
+                      </div>
+                    </div>
+
+                    
+                    <div class="org-vline org-vline-sm" aria-hidden="true"></div>
+                    <div class="org-kids">
+                      <div class="org-kids-rail" aria-hidden="true"></div>
+                      
+                      <div class="org-kid">
+                        <div class="org-drop org-drop-sm" aria-hidden="true"></div>
+                        <div class="org-box org-box-kid">
+                          <div class="org-title">Departments Manager</div>
+                          
+                        </div>
+                      </div>
+                      
+                      <div class="org-kid">
+                        <div class="org-drop org-drop-sm" aria-hidden="true"></div>
+                        <div class="org-box org-box-kid">
+                          <div class="org-title">Secretary of the Charity Association</div>
+                          
+                        </div>
+                      </div>
+                      
+                      <div class="org-kid">
+                        <div class="org-drop org-drop-sm" aria-hidden="true"></div>
+                        <div class="org-box org-box-kid">
+                          <div class="org-title">Provincial Affairs Secretary</div>
+                          
+                        </div>
+                      </div>
+                      
+                    </div>
+                    
+                  </div>
+                  
+                  <div class="org-dep-col ">
+                    <div class="org-drop" aria-hidden="true"></div>
+                    <div class="org-box org-box-dep">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Deputy for Legal &amp; Administrative Affairs</div>
+                        
+                      </div>
+                    </div>
+
+                    
+                  </div>
+                  
+                  <div class="org-dep-col ">
+                    <div class="org-drop" aria-hidden="true"></div>
+                    <div class="org-box org-box-dep">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Deputy for Finance &amp; Support</div>
+                        
+                      </div>
+                    </div>
+
+                    
+                  </div>
+                  
+                  <div class="org-dep-col has-kids">
+                    <div class="org-drop" aria-hidden="true"></div>
+                    <div class="org-box org-box-dep">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Deputy for Communications &amp; Media</div>
+                        
+                      </div>
+                    </div>
+
+                    
+                    <div class="org-vline org-vline-sm" aria-hidden="true"></div>
+                    <div class="org-kids">
+                      <div class="org-kids-rail" aria-hidden="true"></div>
+                      
+                      <div class="org-kid">
+                        <div class="org-drop org-drop-sm" aria-hidden="true"></div>
+                        <div class="org-box org-box-kid">
+                          <div class="org-title">Public Relations Manager</div>
+                          
+                        </div>
+                      </div>
+                      
+                      <div class="org-kid">
+                        <div class="org-drop org-drop-sm" aria-hidden="true"></div>
+                        <div class="org-box org-box-kid">
+                          <div class="org-title">Media Manager</div>
+                          
+                        </div>
+                      </div>
+                      
+                    </div>
+                    
+                  </div>
+                  
+                  <div class="org-dep-col ">
+                    <div class="org-drop" aria-hidden="true"></div>
+                    <div class="org-box org-box-dep">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Parliamentary Deputy</div>
+                        
+                      </div>
+                    </div>
+
+                    
+                  </div>
+                  
+                  <div class="org-dep-col ">
+                    <div class="org-drop" aria-hidden="true"></div>
+                    <div class="org-box org-box-dep">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Deputy for Welfare &amp; Tourism</div>
+                        
+                      </div>
+                    </div>
+
+                    
+                  </div>
+                  
+                  <div class="org-dep-col has-kids">
+                    <div class="org-drop" aria-hidden="true"></div>
+                    <div class="org-box org-box-dep">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Economic Affairs Deputy</div>
+                        
+                      </div>
+                    </div>
+
+                    
+                    <div class="org-vline org-vline-sm" aria-hidden="true"></div>
+                    <div class="org-kids">
+                      <div class="org-kids-rail" aria-hidden="true"></div>
+                      
+                      <div class="org-kid">
+                        <div class="org-drop org-drop-sm" aria-hidden="true"></div>
+                        <div class="org-box org-box-kid">
+                          <div class="org-title">Companies &amp; Institutes</div>
+                          
+                        </div>
+                      </div>
+                      
+                    </div>
+                    
+                  </div>
+                  
+                  <div class="org-dep-col ">
+                    <div class="org-drop" aria-hidden="true"></div>
+                    <div class="org-box org-box-dep">
+                      
+                      <div class="org-box-text">
+                        <div class="org-title">Technology Deputy</div>
+                        
+                      </div>
+                    </div>
+
+                    
+                  </div>
+                  
+                </div>
+              </div>
+              
+
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / EXECUTIVE ARMS – solar system -->
+  <section id="services" class="py-16 lg:py-20 relative overflow-hidden arms-section">
+    <div class="arms-section-bg" aria-hidden="true"></div>
+
+    <!-- ambient side fields -->
+    <div class="arms-ambient" aria-hidden="true">
+      <div class="arms-side arms-side--left">
+        <span class="arms-orb arms-orb--1"></span>
+        <span class="arms-orb arms-orb--2"></span>
+        <span class="arms-orb arms-orb--3"></span>
+        <span class="arms-float f1"></span>
+        <span class="arms-float f2"></span>
+        <span class="arms-float f3"></span>
+        <span class="arms-float f4"></span>
+        <span class="arms-float f5"></span>
+        <span class="arms-spark s1"></span>
+        <span class="arms-spark s2"></span>
+        <span class="arms-spark s3"></span>
+        <span class="arms-spark s4"></span>
+        <span class="arms-ring r1"></span>
+        <span class="arms-ring r2"></span>
+      </div>
+      <div class="arms-side arms-side--right">
+        <span class="arms-orb arms-orb--1"></span>
+        <span class="arms-orb arms-orb--2"></span>
+        <span class="arms-orb arms-orb--3"></span>
+        <span class="arms-float f1"></span>
+        <span class="arms-float f2"></span>
+        <span class="arms-float f3"></span>
+        <span class="arms-float f4"></span>
+        <span class="arms-float f5"></span>
+        <span class="arms-spark s1"></span>
+        <span class="arms-spark s2"></span>
+        <span class="arms-spark s3"></span>
+        <span class="arms-spark s4"></span>
+        <span class="arms-ring r1"></span>
+        <span class="arms-ring r2"></span>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-5 sm:mb-7 fade-up">
+        <div class="arms-section-ornament mx-auto mb-3"></div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-2 text-white">Executive Arms</h2>
+        <p class="text-white/65 text-sm max-w-md mx-auto">Operational arms of Mehrafarin Artists Foundation</p>
+      </div>
+
+      
+      
+      <div class="solar fade-up" style="--n: 7;">
+        <div class="solar-stage">
+          <div class="solar-orbit solar-orbit--a" aria-hidden="true"></div>
+          <div class="solar-orbit solar-orbit--b" aria-hidden="true"></div>
+          <div class="solar-orbit solar-orbit--c" aria-hidden="true"></div>
+          <div class="solar-dust" aria-hidden="true"></div>
+
+          <div class="solar-sun">
+            <div class="solar-sun-rays" aria-hidden="true"></div>
+            <div class="solar-sun-core">
+              <img src="../static/images/logo.png" alt="بنیاد هنرمندان مهرآفرین" />
+            </div>
+          </div>
+
+          <div class="solar-spin">
+            
+            <div class="solar-planet is-link" style="--i: 0;">
+              
+              <a class="solar-planet-card" href="https://www.haftrokhnews.com/" target="_blank" rel="noopener noreferrer" title="Haft Rokh News Media">
+              
+                <div class="solar-planet-logo">
+                  
+                  <img src="../static/images/arms/haftrokh-news.jpg" alt="Haft Rokh News Media" loading="lazy" />
+                  
+                </div>
+                <div class="solar-planet-name">Haft Rokh News Media</div>
+              
+              </a>
+              
+            </div>
+            
+            <div class="solar-planet is-link" style="--i: 1;">
+              
+              <a class="solar-planet-card" href="https://app.haftrokhclub.ir/" target="_blank" rel="noopener noreferrer" title="Haft Rokh Technology &amp; Trade Development Company">
+              
+                <div class="solar-planet-logo">
+                  
+                  <img src="../static/images/arms/haftrokh-company.jpg" alt="Haft Rokh Technology &amp; Trade Development Company" loading="lazy" />
+                  
+                </div>
+                <div class="solar-planet-name">Haft Rokh Technology &amp; Trade Development Company</div>
+              
+              </a>
+              
+            </div>
+            
+            <div class="solar-planet " style="--i: 2;">
+              
+              <div class="solar-planet-card">
+              
+                <div class="solar-planet-logo">
+                  
+                  <img src="../static/images/arms/capital-dev.jpeg" alt="MehrAfarin Artists Capital Development Company" loading="lazy" />
+                  
+                </div>
+                <div class="solar-planet-name">MehrAfarin Artists Capital Development Company</div>
+              
+              </div>
+              
+            </div>
+            
+            <div class="solar-planet " style="--i: 3;">
+              
+              <div class="solar-planet-card">
+              
+                <div class="solar-planet-logo">
+                  
+                  <img src="../static/uploads/arms/7a5b2d3fd9920434e8e029d3.jpg" alt="Kardaran Hooshmand Paya Company" loading="lazy" />
+                  
+                </div>
+                <div class="solar-planet-name">Kardaran Hooshmand Paya Company</div>
+              
+              </div>
+              
+            </div>
+            
+            <div class="solar-planet " style="--i: 4;">
+              
+              <div class="solar-planet-card">
+              
+                <div class="solar-planet-logo">
+                  
+                  <img src="../static/images/arms/culture-institute.jpeg" alt="MehrAfarin Multi-Purpose Cultural &amp; Artistic Institute" loading="lazy" />
+                  
+                </div>
+                <div class="solar-planet-name">MehrAfarin Multi-Purpose Cultural &amp; Artistic Institute</div>
+              
+              </div>
+              
+            </div>
+            
+            <div class="solar-planet " style="--i: 5;">
+              
+              <div class="solar-planet-card">
+              
+                <div class="solar-planet-logo">
+                  
+                  <img src="../static/images/arms/vocational-school.jpg" alt="MehrAfarin Independent Vocational Training Center" loading="lazy" />
+                  
+                </div>
+                <div class="solar-planet-name">MehrAfarin Independent Vocational Training Center</div>
+              
+              </div>
+              
+            </div>
+            
+            <div class="solar-planet " style="--i: 6;">
+              
+              <div class="solar-planet-card">
+              
+                <div class="solar-planet-logo">
+                  
+                  <span class="solar-planet-fallback">ص</span>
+                  
+                </div>
+                <div class="solar-planet-name">Foundation Charity Fund</div>
+              
+              </div>
+              
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+<!-- GOALS + PROGRAMS (merged) -->
+  <section id="goals" class="gp-section py-20 lg:py-28 relative overflow-hidden">
+    <div class="gp-bg" aria-hidden="true"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-10 fade-up">
+        <div class="gp-badge">Goals &amp; Programs</div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3" style="color:#1A1A1A;">Strategic goals &amp; foundation programs</h2>
+        <p class="text-gray-500 max-w-xl mx-auto text-sm">Strategic path and practical programs of Mehrafarin Artists Foundation</p>
+        <div class="gp-line mx-auto mt-4"></div>
+      </div>
+
+      <div class="gp-tabs fade-up" role="tablist">
+        <button type="button" class="gp-tab is-active" data-gp-tab="goals" role="tab" aria-selected="true">Strategic goals</button>
+        <button type="button" class="gp-tab" data-gp-tab="programs" role="tab" aria-selected="false">Programs</button>
+      </div>
+
+      <div class="gp-panel is-active" data-gp-panel="goals" role="tabpanel">
+        <div class="gp-grid">
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">1</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Upholding dignity and standing</h3>
+              <p class="gp-desc">Supporting artists&#39; dignity, professional standing and social status</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">2</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Empowering every generation</h3>
+              <p class="gp-desc">Support and empowerment from veterans to youth and emerging talent</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">3</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Synergy of the seven arts</h3>
+              <p class="gp-desc">Building synergy across disciplines and practitioners of the seven arts</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">4</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Developing the art economy</h3>
+              <p class="gp-desc">Growing the art economy and sustainable economic opportunities for artists</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">5</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Marketing and sales of artworks</h3>
+              <p class="gp-desc">Supporting introduction, presentation, marketing and sale of artworks</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">6</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Welfare and specialized services</h3>
+              <p class="gp-desc">Expanding access to welfare, healthcare, legal, professional and social services</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">7</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Connecting with capacities</h3>
+              <p class="gp-desc">Effective links between artists and public, private and community capacities</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">8</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Education and knowledge transfer</h3>
+              <p class="gp-desc">Supporting education, research, mentoring and growth of the next generation</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">9</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Social responsibility</h3>
+              <p class="gp-desc">Advancing social responsibility centered on art, artists and society</p>
+            </div>
+          </article>
+          
+          <article class="gp-card fade-up">
+            <div class="gp-num">10</div>
+            <div class="gp-body">
+              <h3 class="gp-title">National and international visibility</h3>
+              <p class="gp-desc">Helping showcase Iran&#39;s art and artists nationally and internationally</p>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+
+      <div class="gp-panel" data-gp-panel="programs" role="tabpanel" hidden>
+        <div class="gp-grid">
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num ">1</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Artist support and empowerment</h3>
+              <p class="gp-desc">Supporting every generation from veterans to young artists and emerging talent</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num gp-num-gold">2</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Art economy, market and sales</h3>
+              <p class="gp-desc">Growing the art market, supporting sales and sustainable economic opportunities</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num ">3</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Welfare, social and specialized services</h3>
+              <p class="gp-desc">Providing welfare, healthcare, legal, administrative and specialized services</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num gp-num-gold">4</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Media and communications</h3>
+              <p class="gp-desc">Producing specialized content, introducing artists and highlighting key issues</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num ">5</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Education, research and mentoring</h3>
+              <p class="gp-desc">Advancing specialized training, applied research and mentoring</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num gp-num-gold">6</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Social responsibility and philanthropy</h3>
+              <p class="gp-desc">Supporting artists with disabilities, veterans and social initiatives</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num ">7</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Technology and digital services</h3>
+              <p class="gp-desc">Using modern technology to streamline services and communication</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num gp-num-gold">8</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Cultural events and activities</h3>
+              <p class="gp-desc">Hosting events, festivals, conferences and cultural programs</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num ">9</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Partnerships and institutional collaboration</h3>
+              <p class="gp-desc">Building effective partnerships with public, private and community institutions</p>
+            </div>
+          </article>
+          
+          <article class="gp-card gp-card-prog fade-up">
+            <div class="gp-num gp-num-gold">10</div>
+            <div class="gp-body">
+              <h3 class="gp-title">Infrastructure and core services development</h3>
+              <p class="gp-desc">Strengthening infrastructure and core services that support the arts community</p>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- ECONOMY – solid teal only -->
+  <section class="py-24 lg:py-32 footer-bg relative overflow-hidden economy-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-14 fade-up">
+        <div class="inline-block px-4 py-1.5 rounded-full text-sm font-medium mb-5 bg-white/15 text-white">Strategic Focus</div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-5">Art Economy: From Support to Empowerment</h2>
+        <p class="text-white/85 max-w-3xl mx-auto leading-relaxed">The art economy is a core focus: from support to empowerment and creating sustainable professional and economic opportunities for artists.</p>
+      </div>
+      <div class="text-center fade-up">
+        <div class="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white/15">
+          <span class="font-semibold text-white/90">Goal:</span>
+          <span class="text-white">Economic empowerment of artists and shared value for art and society.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- AMBASSADORS (سفیران) – قاب طلایی با نقوش هندسی ایرانی -->
+  <section id="ambassadors" class="py-20 lg:py-28 relative overflow-hidden ambassadors-section">
+    <div class="amb-section-glow" aria-hidden="true"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-14 fade-up section-heading">
+        <div class="inline-block px-4 py-1 rounded-full text-xs font-medium mb-4 border border-white/20 text-white/60">Companion faces</div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3 text-white">Foundation Ambassadors</h2>
+        <p class="text-white/50 max-w-lg mx-auto">Artists and figures who champion the foundation&#39;s message</p>
+        <div class="mx-auto mt-5 amb-title-ornament" aria-hidden="true">
+          <span class="amb-orn-star"></span>
+          <span class="amb-orn-line"></span>
+          <span class="amb-orn-star"></span>
+        </div>
+      </div>
+
+      
+      <div class="ambassador-grid fade-up" id="ambassadorGrid">
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame is-clickable"
+            
+            data-amb-src="../static/uploads/ambassadors/982b69bb16bdcd8a86671d8f.jpg"
+            data-amb-name="Dr. Qotb al-Din Sadeghi"
+            data-amb-title=""
+            data-amb-field=""
+            aria-label="View photo Dr. Qotb al-Din Sadeghi"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <img src="../static/uploads/ambassadors/982b69bb16bdcd8a86671d8f.jpg" alt="Dr. Qotb al-Din Sadeghi" loading="lazy" decoding="async" />
+              <span class="ambassador-frame-overlay" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3" stroke-linecap="round"/></svg>
+              </span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Dr. Qotb al-Din Sadeghi</h3>
+            
+            
+          </div>
+        </article>
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame is-clickable"
+            
+            data-amb-src="../static/uploads/ambassadors/131746ea26007cd7e779ec6d.jpg"
+            data-amb-name="Mohammad Reza Taleghani"
+            data-amb-title=""
+            data-amb-field=""
+            aria-label="View photo Mohammad Reza Taleghani"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <img src="../static/uploads/ambassadors/131746ea26007cd7e779ec6d.jpg" alt="Mohammad Reza Taleghani" loading="lazy" decoding="async" />
+              <span class="ambassador-frame-overlay" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3" stroke-linecap="round"/></svg>
+              </span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Mohammad Reza Taleghani</h3>
+            
+            
+          </div>
+        </article>
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame is-clickable"
+            
+            data-amb-src="../static/uploads/ambassadors/8ea6052aa0f70119418b4609.jpg"
+            data-amb-name="Dr. Zahra Abedi"
+            data-amb-title=""
+            data-amb-field=""
+            aria-label="View photo Dr. Zahra Abedi"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <img src="../static/uploads/ambassadors/8ea6052aa0f70119418b4609.jpg" alt="Dr. Zahra Abedi" loading="lazy" decoding="async" />
+              <span class="ambassador-frame-overlay" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3" stroke-linecap="round"/></svg>
+              </span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Dr. Zahra Abedi</h3>
+            
+            
+          </div>
+        </article>
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame is-clickable"
+            
+            data-amb-src="../static/uploads/ambassadors/6282cb267ea52c364d4717d7.jpg"
+            data-amb-name="Saman Khalilian"
+            data-amb-title=""
+            data-amb-field=""
+            aria-label="View photo Saman Khalilian"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <img src="../static/uploads/ambassadors/6282cb267ea52c364d4717d7.jpg" alt="Saman Khalilian" loading="lazy" decoding="async" />
+              <span class="ambassador-frame-overlay" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3" stroke-linecap="round"/></svg>
+              </span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Saman Khalilian</h3>
+            
+            
+          </div>
+        </article>
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame is-clickable"
+            
+            data-amb-src="../static/uploads/ambassadors/599a518cc2dfc594c4529bb0.jpg"
+            data-amb-name="Ebrahim Niroomand"
+            data-amb-title=""
+            data-amb-field=""
+            aria-label="View photo Ebrahim Niroomand"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <img src="../static/uploads/ambassadors/599a518cc2dfc594c4529bb0.jpg" alt="Ebrahim Niroomand" loading="lazy" decoding="async" />
+              <span class="ambassador-frame-overlay" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3" stroke-linecap="round"/></svg>
+              </span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Ebrahim Niroomand</h3>
+            
+            
+          </div>
+        </article>
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame is-clickable"
+            
+            data-amb-src="../static/uploads/ambassadors/d70425a2abcb25fd3c47d1e3.jpg"
+            data-amb-name="Tohid Masoumi"
+            data-amb-title=""
+            data-amb-field=""
+            aria-label="View photo Tohid Masoumi"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <img src="../static/uploads/ambassadors/d70425a2abcb25fd3c47d1e3.jpg" alt="Tohid Masoumi" loading="lazy" decoding="async" />
+              <span class="ambassador-frame-overlay" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3" stroke-linecap="round"/></svg>
+              </span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Tohid Masoumi</h3>
+            
+            
+          </div>
+        </article>
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame is-clickable"
+            
+            data-amb-src="../static/uploads/ambassadors/31e7d3ad7b54638bfffc1da5.jpg"
+            data-amb-name="Hamid Nili"
+            data-amb-title=""
+            data-amb-field=""
+            aria-label="View photo Hamid Nili"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <img src="../static/uploads/ambassadors/31e7d3ad7b54638bfffc1da5.jpg" alt="Hamid Nili" loading="lazy" decoding="async" />
+              <span class="ambassador-frame-overlay" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3" stroke-linecap="round"/></svg>
+              </span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Hamid Nili</h3>
+            
+            
+          </div>
+        </article>
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame is-clickable"
+            
+            data-amb-src="../static/uploads/ambassadors/ea987a3fa3ebc4843d8a280c.jpg"
+            data-amb-name="Vahid Lak"
+            data-amb-title=""
+            data-amb-field=""
+            aria-label="View photo Vahid Lak"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <img src="../static/uploads/ambassadors/ea987a3fa3ebc4843d8a280c.jpg" alt="Vahid Lak" loading="lazy" decoding="async" />
+              <span class="ambassador-frame-overlay" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3" stroke-linecap="round"/></svg>
+              </span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Vahid Lak</h3>
+            
+            
+          </div>
+        </article>
+        
+        <article class="ambassador-card">
+          <button
+            type="button"
+            class="ambassador-frame"
+            
+            disabled
+            aria-disabled="true"
+            
+          >
+            
+            <span class="amb-gold-frame" aria-hidden="true"></span>
+            <svg class="amb-corner amb-corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+            <svg class="amb-corner amb-corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 2 L23 14 L35 14 L25.5 21.5 L29 34 L20 26.5 L11 34 L14.5 21.5 L5 14 L17 14 Z" fill="url(#ambGoldGrad)"/>
+              <circle cx="20" cy="18" r="3.2" fill="#1a322d"/>
+              <circle cx="20" cy="18" r="1.6" fill="#e8d4ae"/>
+            </svg>
+
+            <span class="ambassador-photo">
+              
+              <span class="ambassador-fallback">ا</span>
+              
+            </span>
+          </button>
+          <div class="ambassador-meta">
+            <h3 class="ambassador-name">Ahmad Moghimi</h3>
+            
+            
+          </div>
+        </article>
+        
+      </div>
+      
+    </div>
+
+    
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <linearGradient id="ambGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f0dfb8"/>
+          <stop offset="40%" stop-color="#c5a572"/>
+          <stop offset="70%" stop-color="#a8874a"/>
+          <stop offset="100%" stop-color="#e8d4ae"/>
+        </linearGradient>
+        <linearGradient id="ambGoldGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#e8d4ae"/>
+          <stop offset="50%" stop-color="#c5a572"/>
+          <stop offset="100%" stop-color="#8a6b3a"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </section>
+
+  <!-- Portrait lightbox (board, ambassadors, …) -->
+  <div id="ambassadorLightbox" class="amb-lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="نمایش تصویر">
+    <button type="button" class="amb-lightbox-close" aria-label="Close">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="amb-lightbox-panel">
+      <img class="amb-lightbox-img" alt="" />
+      <div class="amb-lightbox-caption">
+        <strong class="amb-lightbox-name"></strong>
+        <span class="amb-lightbox-sub"></span>
+      </div>
+    </div>
+  </div>
+
+<!-- REPRESENTATIVES -->
+  <section id="representatives" class="reps-section py-20 lg:py-28 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-8 fade-up">
+        <div class="reps-badge">Branches</div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3" style="color:#1A1A1A;">Branches</h2>
+        <p class="text-gray-500 max-w-lg mx-auto text-sm">Mehrafarin foundation branch network across the country</p>
+        <div class="gp-line mx-auto mt-4"></div>
+        
+        <p class="reps-stats fade-up" id="repsStats">
+          2 of 31 provinces have a branch
+        </p>
+        
+      </div>
+
+      <div class="reps-filter fade-up" id="repsFilter">
+        <div class="reps-filter-toolbar">
+          <label class="reps-filter-label" for="repsSearch">Search &amp; select province</label>
+          <div class="reps-search-wrap">
+            <svg class="reps-search-icon" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
+            <input type="search" id="repsSearch" class="reps-search" placeholder="Type a province name…" autocomplete="off" enterkeyhint="search" />
+            <button type="button" class="reps-search-clear" id="repsSearchClear" hidden aria-label="پاک کردن">×</button>
+          </div>
+        </div>
+
+        <div class="reps-chips" id="repsChips" role="listbox" aria-label="Search &amp; select province">
+          <button type="button" class="reps-chip is-active is-all" data-province="" role="option" aria-selected="true">
+            All provinces
+          </button>
+          
+          <button type="button"
+                  class="reps-chip has-branch"
+                  data-province="اصفهان"
+                  data-label="Isfahan"
+                  data-has-branch="1"
+                  role="option"
+                  aria-selected="false">
+            <span class="reps-chip-dot" aria-hidden="true"></span>
+            <span class="reps-chip-label">Isfahan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip has-branch"
+                  data-province="البرز"
+                  data-label="Alborz"
+                  data-has-branch="1"
+                  role="option"
+                  aria-selected="false">
+            <span class="reps-chip-dot" aria-hidden="true"></span>
+            <span class="reps-chip-label">Alborz</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="آذربایجان شرقی"
+                  data-label="East Azerbaijan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">East Azerbaijan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="آذربایجان غربی"
+                  data-label="West Azerbaijan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">West Azerbaijan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="اردبیل"
+                  data-label="Ardabil"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Ardabil</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="ایلام"
+                  data-label="Ilam"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Ilam</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="بوشهر"
+                  data-label="Bushehr"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Bushehr</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="تهران"
+                  data-label="Tehran"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Tehran</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="چهارمحال و بختیاری"
+                  data-label="Chaharmahal and Bakhtiari"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Chaharmahal and Bakhtiari</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="خراسان جنوبی"
+                  data-label="South Khorasan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">South Khorasan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="خراسان رضوی"
+                  data-label="Razavi Khorasan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Razavi Khorasan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="خراسان شمالی"
+                  data-label="North Khorasan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">North Khorasan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="خوزستان"
+                  data-label="Khuzestan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Khuzestan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="زنجان"
+                  data-label="Zanjan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Zanjan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="سمنان"
+                  data-label="Semnan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Semnan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="سیستان و بلوچستان"
+                  data-label="Sistan and Baluchestan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Sistan and Baluchestan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="فارس"
+                  data-label="Fars"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Fars</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="قزوین"
+                  data-label="Qazvin"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Qazvin</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="قم"
+                  data-label="Qom"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Qom</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="کردستان"
+                  data-label="Kurdistan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Kurdistan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="کرمان"
+                  data-label="Kerman"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Kerman</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="کرمانشاه"
+                  data-label="Kermanshah"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Kermanshah</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="کهگیلویه و بویراحمد"
+                  data-label="Kohgiluyeh and Boyer-Ahmad"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Kohgiluyeh and Boyer-Ahmad</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="گلستان"
+                  data-label="Golestan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Golestan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="گیلان"
+                  data-label="Gilan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Gilan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="لرستان"
+                  data-label="Lorestan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Lorestan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="مازندران"
+                  data-label="Mazandaran"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Mazandaran</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="مرکزی"
+                  data-label="Markazi"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Markazi</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="هرمزگان"
+                  data-label="Hormozgan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Hormozgan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="همدان"
+                  data-label="Hamadan"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Hamadan</span>
+          </button>
+          
+          <button type="button"
+                  class="reps-chip"
+                  data-province="یزد"
+                  data-label="Yazd"
+                  data-has-branch="0"
+                  role="option"
+                  aria-selected="false">
+            
+            <span class="reps-chip-label">Yazd</span>
+          </button>
+          
+        </div>
+
+        <div class="reps-legend">
+          <span class="reps-legend-item"><span class="reps-chip-dot"></span> Has branch</span>
+        </div>
+      </div>
+
+      <p class="reps-showing" id="repsShowing" hidden></p>
+
+      <div class="reps-grid" id="repsGrid">
+        
+        
+        
+        
+        
+        <article class="reps-card fade-up" data-province="اصفهان">
+          <div class="reps-card-top">
+            <div class="reps-pin">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <h3 class="reps-name">Isfahan Branch</h3>
+              <p class="reps-place">Isfahan</p>
+            </div>
+          </div>
+          
+          <div class="reps-manager">
+            <span class="reps-manager-label">Representative</span>
+            <span class="reps-manager-name">Mohammad Mehdi Pariza</span>
+          </div>
+          
+          
+          
+        </article>
+        
+        
+        
+        
+        
+        <article class="reps-card fade-up" data-province="اصفهان">
+          <div class="reps-card-top">
+            <div class="reps-pin">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <h3 class="reps-name">Kashan Branch</h3>
+              <p class="reps-place">Kashan · Isfahan</p>
+            </div>
+          </div>
+          
+          <div class="reps-manager">
+            <span class="reps-manager-label">Representative</span>
+            <span class="reps-manager-name">Qotbi</span>
+          </div>
+          
+          
+          
+        </article>
+        
+        
+        
+        
+        
+        <article class="reps-card fade-up" data-province="البرز">
+          <div class="reps-card-top">
+            <div class="reps-pin">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <h3 class="reps-name">Alborz Branch</h3>
+              <p class="reps-place">Karaj · Alborz</p>
+            </div>
+          </div>
+          
+          
+          
+        </article>
+        
+      </div>
+
+      <div class="reps-empty-state" id="repsEmpty" hidden>
+        <div class="reps-empty-icon" aria-hidden="true">
+          <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <p class="reps-empty-title" id="repsEmptyTitle">No branch registered in this province yet.</p>
+        <p class="reps-empty-hint">The foundation&#39;s branch network is expanding across the country.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- NEWS & EVENTS -->
+  <section id="news" class="news-section py-20 lg:py-28 relative overflow-hidden">
+    <div class="news-section-bg" aria-hidden="true"></div>
+    <div class="news-decor news-decor-tl" aria-hidden="true"></div>
+    <div class="news-decor news-decor-br" aria-hidden="true"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-14 fade-up section-heading">
+        <div class="news-badge">
+          <span class="news-badge-dot"></span>
+          News
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3" style="color:#1A1A1A;">News &amp; Events</h2>
+        <p class="text-gray-500 max-w-xl mx-auto text-sm">Announcements, news and events from the foundation for the arts community</p>
+        <div class="news-line mx-auto mt-5"></div>
+      </div>
+
+      
+      <div class="news-empty fade-up">
+        <div class="news-empty-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10l4 4v10a2 2 0 01-2 2z"/><path stroke-linecap="round" d="M14 4v4h4M9 12h6M9 16h4"/></svg>
+        </div>
+        <p>News and announcements will be published here soon.</p>
+        <span>Stay updated</span>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery-section py-20 lg:py-28 relative overflow-hidden">
+    <div class="gallery-section-bg" aria-hidden="true"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-12 fade-up section-heading">
+        <div class="gallery-badge">Gallery</div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3 text-white">Photo Gallery</h2>
+        <p class="text-white/55 max-w-xl mx-auto text-sm">Selected moments from foundation activities and events with captions</p>
+        <div class="gallery-line mx-auto mt-4"></div>
+      </div>
+
+      
+      <p class="text-center text-white/50 text-sm fade-up">The gallery will be updated with new photos and videos soon.</p>
+      
+    </div>
+  </section>
+
+  <!-- Gallery lightbox -->
+  <div id="galleryLightbox" class="gallery-lightbox" hidden>
+    <button type="button" class="gallery-lb-close" aria-label="Close">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="gallery-lb-stage">
+      <div class="gallery-lb-content"></div>
+      <div class="gallery-lb-meta">
+        <strong class="gallery-lb-title"></strong>
+        <p class="gallery-lb-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- DEPARTMENTS -->
+  <section id="departments" class="dept-section py-20 lg:py-28 relative overflow-hidden">
+    <div class="dept-bg" aria-hidden="true"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-10 fade-up">
+        <div class="dept-badge">Departments</div>
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3" style="color:#1A1A1A;">Departments</h2>
+        <p class="text-gray-500 max-w-xl mx-auto text-sm">Specialized departments under the executive deputy</p>
+        <div class="dept-line mx-auto mt-4"></div>
+      </div>
+
+      
+      <div class="dept-toolbar fade-up">
+        <input type="search" id="deptSearch" class="dept-search" placeholder="Search departments..." autocomplete="off" />
+        <div class="dept-count"><span id="deptVisibleCount">15</span> departments</div>
+      </div>
+
+      <div class="dept-grid" id="deptGrid">
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان هنرهای نمایشی"
+          data-title="Performing Arts Department"
+          data-num="01"
+          data-specs='["\u0628\u0627\u0632\u06cc\u06af\u0631\u06cc", "\u06a9\u0627\u0631\u06af\u0631\u062f\u0627\u0646\u06cc", "\u0646\u0645\u0627\u06cc\u0634\u0646\u0627\u0645\u0647\u200c\u0646\u0648\u06cc\u0633\u06cc", "\u062f\u0633\u062a\u06cc\u0627\u0631\u06cc \u06a9\u0627\u0631\u06af\u0631\u062f\u0627\u0646", "\u0646\u0648\u0631", "\u0637\u0631\u0627\u062d\u06cc \u06af\u0631\u06cc\u0645", "\u0635\u062f\u0627 \u0648 \u0645\u0648\u0633\u06cc\u0642\u06cc", "\u0645\u062f\u06cc\u0631\u06cc\u062a \u062a\u0648\u0644\u06cc\u062f \u0648 \u0635\u062d\u0646\u0647", "\u06af\u0631\u06cc\u0645 \u0648 \u0686\u0647\u0631\u0647\u200c\u067e\u0631\u062f\u0627\u0632\u06cc", "\u0637\u0631\u0627\u062d\u06cc \u0648 \u0633\u0627\u062e\u062a \u0639\u0631\u0648\u0633\u06a9", "\u0639\u0631\u0648\u0633\u06a9\u200c\u06af\u0631\u062f\u0627\u0646\u06cc", "\u0645\u062f\u06cc\u0631\u06cc\u062a \u0635\u062d\u0646\u0647", "\u062d\u0631\u06a9\u062a\u060c \u0631\u0642\u0635 \u0648 \u067e\u0631\u0641\u0648\u0631\u0645\u0646\u0633", "\u062f\u06a9\u0648\u0631 \u0648 \u0633\u0627\u062e\u062a \u062f\u06a9\u0648\u0631", "\u062a\u0648\u0644\u06cc\u062f \u0648 \u062a\u062f\u0627\u0631\u06a9\u0627\u062a", "\u0646\u0642\u062f \u0648 \u067e\u0698\u0648\u0647\u0634 \u062a\u0626\u0627\u062a\u0631", "\u0635\u062f\u0627\u0628\u0631\u062f\u0627\u0631\u06cc \u0648 \u0646\u0648\u0631\u067e\u0631\u062f\u0627\u0632\u06cc", "\u0633\u0627\u06cc\u0631 \u062a\u062e\u0635\u0635\u200c\u0647\u0627\u06cc \u0647\u0646\u0631\u0647\u0627\u06cc \u0646\u0645\u0627\u06cc\u0634\u06cc"]'
+          data-search="دپارتمان هنرهای نمایشی Performing Arts Department بازیگری کارگردانی نمایشنامه‌نویسی دستیاری کارگردان نور طراحی گریم صدا و موسیقی مدیریت تولید و صحنه گریم و چهره‌پردازی طراحی و ساخت عروسک عروسک‌گردانی مدیریت صحنه حرکت، رقص و پرفورمنس دکور و ساخت دکور تولید و تدارکات نقد و پژوهش تئاتر صدابرداری و نورپردازی سایر تخصص‌های هنرهای نمایشی"
+          style="--dept-accent: #00A99B;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">01</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Performing Arts Department</span>
+            
+            <span class="dept-spec-count">18 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان سینما، تلویزیون و رسانه‌های تصویری"
+          data-title="Cinema, Television &amp; Visual Media Department"
+          data-num="02"
+          data-specs='["\u06a9\u0627\u0631\u06af\u0631\u062f\u0627\u0646\u06cc", "\u062a\u0647\u06cc\u0647\u200c\u06a9\u0646\u0646\u062f\u06af\u06cc", "\u0641\u06cc\u0644\u0645\u200c\u0646\u0627\u0645\u0647\u200c\u0646\u0648\u06cc\u0633\u06cc", "\u0628\u0627\u0632\u06cc\u06af\u0631\u06cc", "\u0641\u06cc\u0644\u0645\u200c\u0628\u0631\u062f\u0627\u0631\u06cc \u0648 \u062a\u0635\u0648\u06cc\u0631\u0628\u0631\u062f\u0627\u0631\u06cc", "\u0635\u062f\u0627\u0628\u0631\u062f\u0627\u0631\u06cc \u0648 \u0635\u062f\u0627\u06af\u0630\u0627\u0631\u06cc", "\u062a\u062f\u0648\u06cc\u0646 \u0648 \u0645\u0648\u0646\u062a\u0627\u0698", "\u0637\u0631\u0627\u062d \u0635\u062d\u0646\u0647 \u0648 \u062f\u06a9\u0648\u0631", "\u06af\u0631\u06cc\u0645", "\u062c\u0644\u0648\u0647\u200c\u0647\u0627\u06cc \u0648\u06cc\u0698\u0647", "\u0637\u0631\u0627\u062d\u06cc \u0648 \u062a\u0648\u0644\u06cc\u062f \u0645\u062d\u062a\u0648\u0627\u06cc \u062a\u0635\u0648\u06cc\u0631\u06cc", "\u0645\u0648\u0634\u0646\u200c\u06af\u0631\u0627\u0641\u06cc\u06a9 \u0648 \u062c\u0644\u0648\u0647\u200c\u0647\u0627\u06cc \u062f\u06cc\u062c\u06cc\u062a\u0627\u0644", "\u0645\u0646\u062a\u0642\u062f \u0648 \u067e\u0698\u0648\u0647\u0634\u06af\u0631 \u0633\u06cc\u0646\u0645\u0627 \u0648 \u062a\u0644\u0648\u06cc\u0632\u06cc\u0648\u0646", "\u0645\u0633\u062a\u0646\u062f\u0633\u0627\u0632\u06cc", "\u0627\u0645\u0648\u0631 \u0627\u062c\u0631\u0627\u06cc\u06cc", "\u062f\u0633\u062a\u06cc\u0627\u0631\u06cc \u06a9\u0627\u0631\u06af\u0631\u062f\u0627\u0646", "\u062a\u0648\u0644\u06cc\u062f \u0648 \u062a\u062f\u0627\u0631\u06a9\u0627\u062a", "\u0627\u0646\u06cc\u0645\u06cc\u0634\u0646 \u0648 \u067e\u0648\u06cc\u0627\u0646\u0645\u0627\u06cc\u06cc", "\u062f\u0648\u0628\u0644\u0647 \u0648 \u06af\u0648\u06cc\u0646\u062f\u06af\u06cc", "\u0633\u0627\u06cc\u0631 \u062a\u062e\u0635\u0635\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0633\u06cc\u0646\u0645\u0627\u060c \u062a\u0644\u0648\u06cc\u0632\u06cc\u0648\u0646 \u0648 \u0631\u0633\u0627\u0646\u0647\u200c\u0647\u0627\u06cc \u062a\u0635\u0648\u06cc\u0631\u06cc"]'
+          data-search="دپارتمان سینما، تلویزیون و رسانه‌های تصویری Cinema, Television &amp; Visual Media Department کارگردانی تهیه‌کنندگی فیلم‌نامه‌نویسی بازیگری فیلم‌برداری و تصویربرداری صدابرداری و صداگذاری تدوین و مونتاژ طراح صحنه و دکور گریم جلوه‌های ویژه طراحی و تولید محتوای تصویری موشن‌گرافیک و جلوه‌های دیجیتال منتقد و پژوهشگر سینما و تلویزیون مستندسازی امور اجرایی دستیاری کارگردان تولید و تدارکات انیمیشن و پویانمایی دوبله و گویندگی سایر تخصص‌های مرتبط با سینما، تلویزیون و رسانه‌های تصویری"
+          style="--dept-accent: #C5A572;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">02</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Cinema, Television &amp; Visual Media Department</span>
+            
+            <span class="dept-spec-count">20 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان هنرهای تجسمی"
+          data-title="Visual Arts Department"
+          data-num="03"
+          data-specs='["\u0646\u0642\u0627\u0634\u06cc", "\u0637\u0631\u0627\u062d\u06cc", "\u062e\u0648\u0634\u0646\u0648\u06cc\u0633\u06cc \u0648 \u0646\u06af\u0627\u0631\u06af\u0631\u06cc", "\u0646\u06af\u0627\u0631\u06af\u0631\u06cc \u0648 \u062a\u0630\u0647\u06cc\u0628", "\u0645\u062c\u0633\u0645\u0647\u200c\u0633\u0627\u0632\u06cc \u0648 \u062d\u062c\u0645\u200c\u0633\u0627\u0632\u06cc", "\u0686\u0627\u067e \u062f\u0633\u062a\u06cc", "\u062a\u0635\u0648\u06cc\u0631\u0633\u0627\u0632\u06cc", "\u06af\u0631\u0627\u0641\u06cc\u06a9 \u0648 \u067e\u0648\u0633\u062a\u0631", "\u0639\u06a9\u0627\u0633\u06cc", "\u0647\u0646\u0631 \u0645\u0641\u0647\u0648\u0645\u06cc", "\u0686\u06cc\u062f\u0645\u0627\u0646 \u0648 \u0647\u0646\u0631 \u0645\u062d\u06cc\u0637\u06cc", "\u0647\u0646\u0631 \u062f\u06cc\u062c\u06cc\u062a\u0627\u0644 \u0648 NFT \u0648 \u0631\u0633\u0627\u0646\u0647\u200c\u0647\u0627\u06cc \u0646\u0648\u06cc\u0646"]'
+          data-search="دپارتمان هنرهای تجسمی Visual Arts Department نقاشی طراحی خوشنویسی و نگارگری نگارگری و تذهیب مجسمه‌سازی و حجم‌سازی چاپ دستی تصویرسازی گرافیک و پوستر عکاسی هنر مفهومی چیدمان و هنر محیطی هنر دیجیتال و NFT و رسانه‌های نوین"
+          style="--dept-accent: #2F6F68;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">03</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Visual Arts Department</span>
+            
+            <span class="dept-spec-count">12 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان موسیقی"
+          data-title="Music Department"
+          data-num="04"
+          data-specs='["\u0622\u0647\u0646\u06af\u0633\u0627\u0632 \u0648 \u062a\u0646\u0638\u06cc\u0645 \u0645\u0648\u0633\u06cc\u0642\u06cc", "\u0646\u0648\u0627\u0632\u0646\u062f\u06af\u06cc \u0633\u0627\u0632\u0647\u0627\u06cc \u0627\u06cc\u0631\u0627\u0646\u06cc", "\u062e\u0648\u0627\u0646\u0646\u062f\u06af\u06cc \u0648 \u0622\u0648\u0627\u0632", "\u062a\u0646\u0638\u06cc\u0645\u200c\u06a9\u0646\u0646\u062f\u0647\u060c \u0645\u06cc\u06a9\u0633 \u0648 \u0645\u0633\u062a\u0631", "\u062a\u0631\u0627\u0646\u0647\u200c\u0633\u0631\u0627\u06cc\u06cc \u0648 \u062a\u0635\u0646\u06cc\u0641\u200c\u0633\u0627\u0632\u06cc", "\u0645\u0648\u0633\u06cc\u0642\u06cc \u0633\u0646\u062a\u06cc \u0648 \u0627\u0635\u06cc\u0644 \u0627\u06cc\u0631\u0627\u0646\u06cc", "\u0645\u0648\u0633\u06cc\u0642\u06cc \u067e\u0627\u067e", "\u0645\u0648\u0633\u06cc\u0642\u06cc \u0645\u062d\u0644\u06cc \u0648 \u0646\u0648\u0627\u062d\u06cc", "\u0645\u0648\u0633\u06cc\u0642\u06cc \u062a\u0644\u0641\u06cc\u0642\u06cc \u0648 \u0627\u0644\u06a9\u062a\u0631\u0648\u0646\u06cc\u06a9", "\u0631\u0647\u0628\u0631\u06cc \u0627\u0631\u06a9\u0633\u062a\u0631 \u0648 \u06af\u0631\u0648\u0647\u200c\u0647\u0627\u06cc \u0645\u0648\u0633\u06cc\u0642\u06cc", "\u0635\u062f\u0627\u0628\u0631\u062f\u0627\u0631\u06cc \u0648 \u062a\u0648\u0644\u06cc\u062f \u0645\u0648\u0633\u06cc\u0642\u06cc", "\u0646\u0648\u0627\u0632\u0646\u062f\u06af\u06cc \u0633\u0627\u0632\u0647\u0627\u06cc \u06a9\u0644\u0627\u0633\u06cc\u06a9 \u0648 \u062c\u0647\u0627\u0646\u06cc", "\u0633\u0627\u06cc\u0631 \u062d\u0648\u0632\u0647\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0645\u0648\u0633\u06cc\u0642\u06cc"]'
+          data-search="دپارتمان موسیقی Music Department آهنگساز و تنظیم موسیقی نوازندگی سازهای ایرانی خوانندگی و آواز تنظیم‌کننده، میکس و مستر ترانه‌سرایی و تصنیف‌سازی موسیقی سنتی و اصیل ایرانی موسیقی پاپ موسیقی محلی و نواحی موسیقی تلفیقی و الکترونیک رهبری ارکستر و گروه‌های موسیقی صدابرداری و تولید موسیقی نوازندگی سازهای کلاسیک و جهانی سایر حوزه‌های مرتبط با موسیقی"
+          style="--dept-accent: #00A99B;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">04</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Music Department</span>
+            
+            <span class="dept-spec-count">13 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان طلا، جواهر و نقره"
+          data-title="Gold, Jewelry &amp; Silver Department"
+          data-num="05"
+          data-specs='["\u0637\u0631\u0627\u062d\u06cc \u0637\u0644\u0627\u060c \u062c\u0648\u0627\u0647\u0631 \u0648 \u0646\u0642\u0631\u0647", "\u0633\u0627\u062e\u062a \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u0637\u0644\u0627", "\u0633\u0627\u062e\u062a \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u0646\u0642\u0631\u0647", "\u062c\u0648\u0627\u0647\u0631\u0633\u0627\u0632\u06cc \u0648 \u0645\u062e\u0631\u0627\u062c\u200c\u06a9\u0627\u0631\u06cc", "\u06af\u0648\u0647\u0631\u062a\u0631\u0627\u0634\u06cc \u0648 \u0633\u0646\u06af\u200c\u0647\u0627\u06cc \u0642\u06cc\u0645\u062a\u06cc", "\u0645\u0644\u06cc\u0644\u0647\u200c\u06a9\u0627\u0631\u06cc \u0648 \u0642\u0644\u0645\u200c\u0632\u0646\u06cc", "\u0631\u06cc\u062e\u062a\u0647\u200c\u06af\u0631\u06cc \u0648 \u0642\u0627\u0644\u0628\u200c\u0633\u0627\u0632\u06cc", "\u062d\u06a9\u0627\u06a9\u06cc \u0648 \u0645\u0631\u0635\u0639\u200c\u06a9\u0627\u0631\u06cc", "\u0633\u0627\u062e\u062a \u0632\u06cc\u0648\u0631\u0622\u0644\u0627\u062a \u062f\u0633\u062a\u200c\u0633\u0627\u0632", "\u0633\u0627\u06cc\u0631 \u0641\u0639\u0627\u0644\u06cc\u062a\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0637\u0644\u0627\u060c \u062c\u0648\u0627\u0647\u0631 \u0648 \u0646\u0642\u0631\u0647"]'
+          data-search="دپارتمان طلا، جواهر و نقره Gold, Jewelry &amp; Silver Department طراحی طلا، جواهر و نقره ساخت مصنوعات طلا ساخت مصنوعات نقره جواهرسازی و مخراج‌کاری گوهرتراشی و سنگ‌های قیمتی ملیله‌کاری و قلم‌زنی ریخته‌گری و قالب‌سازی حکاکی و مرصع‌کاری ساخت زیورآلات دست‌ساز سایر فعالیت‌های مرتبط با طلا، جواهر و نقره"
+          style="--dept-accent: #C5A572;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">05</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Gold, Jewelry &amp; Silver Department</span>
+            
+            <span class="dept-spec-count">10 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان معماری"
+          data-title="Architecture Department"
+          data-num="06"
+          data-specs='["\u0645\u0639\u0645\u0627\u0631\u06cc", "\u0645\u0639\u0645\u0627\u0631\u06cc \u062f\u0627\u062e\u0644\u06cc", "\u0637\u0631\u0627\u062d \u0634\u0647\u0631\u06cc", "\u0637\u0631\u0627\u062d \u067e\u0627\u06cc\u062f\u0627\u0631 \u0648 \u0645\u0639\u0645\u0627\u0631\u06cc \u0633\u0628\u0632", "\u0645\u0631\u0645\u062a \u0648 \u0627\u062d\u06cc\u0627\u06cc \u0628\u0646\u0627\u0647\u0627\u06cc \u062a\u0627\u0631\u06cc\u062e\u06cc", "\u0645\u0639\u0645\u0627\u0631\u06cc \u0645\u0646\u0638\u0631", "\u0637\u0631\u0627\u062d \u0648 \u062f\u06a9\u0648\u0631\u0627\u0633\u06cc\u0648\u0646 \u062f\u0627\u062e\u0644\u06cc", "\u0645\u0639\u0645\u0627\u0631\u06cc \u0633\u0646\u062a\u06cc \u0648 \u0628\u0648\u0645\u06cc", "\u0645\u0639\u0645\u0627\u0631 \u0645\u0641\u0647\u0648\u0645\u06cc / \u0647\u0646\u0631\u0645\u0646\u062f \u0641\u0636\u0627\u0633\u0627\u0632", "\u0633\u0627\u06cc\u0631 \u062d\u0648\u0632\u0647\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0645\u0639\u0645\u0627\u0631\u06cc"]'
+          data-search="دپارتمان معماری Architecture Department معماری معماری داخلی طراح شهری طراح پایدار و معماری سبز مرمت و احیای بناهای تاریخی معماری منظر طراح و دکوراسیون داخلی معماری سنتی و بومی معمار مفهومی / هنرمند فضاساز سایر حوزه‌های مرتبط با معماری"
+          style="--dept-accent: #2F6F68;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">06</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Architecture Department</span>
+            
+            <span class="dept-spec-count">10 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان صنایع‌دستی و هنرهای سنتی"
+          data-title="Handicrafts &amp; Traditional Arts Department"
+          data-num="07"
+          data-specs='["\u0633\u0641\u0627\u0644\u200c\u06af\u0631\u06cc \u0648 \u0633\u0631\u0627\u0645\u06cc\u06a9 \u0633\u0646\u062a\u06cc", "\u06af\u0644\u06cc\u0645\u060c \u062c\u0627\u062c\u06cc\u0645 \u0648 \u062f\u0633\u062a\u200c\u0628\u0627\u0641\u062a\u0647\u200c\u0647\u0627\u06cc \u0628\u0648\u0645\u06cc", "\u062e\u0627\u062a\u0645\u200c\u06a9\u0627\u0631\u06cc", "\u0642\u0644\u0645\u200c\u0632\u0646\u06cc\u060c \u0645\u06cc\u0646\u0627\u06a9\u0627\u0631\u06cc \u0648 \u0645\u0634\u0628\u06a9\u200c\u06a9\u0627\u0631\u06cc \u0641\u0644\u0632", "\u062d\u0635\u06cc\u0631\u0628\u0627\u0641\u06cc \u0648 \u0628\u0627\u0641\u062a \u0627\u0644\u06cc\u0627\u0641 \u0637\u0628\u06cc\u0639\u06cc", "\u0634\u06cc\u0634\u0647\u200c\u06af\u0631\u06cc \u0648 \u0622\u0628\u06af\u06cc\u0646\u0647", "\u0641\u0644\u0632\u06a9\u0627\u0631\u06cc \u0648 \u0647\u0646\u0631\u0647\u0627\u06cc \u0633\u0646\u062a\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0641\u0644\u0632", "\u0631\u0648\u062f\u0648\u0632\u06cc\u200c\u0647\u0627 \u0648 \u062f\u0648\u062e\u062a\u200c\u0647\u0627\u06cc \u0633\u0646\u062a\u06cc", "\u0647\u0646\u0631\u0647\u0627\u06cc \u0633\u0646\u06af\u06cc \u0648 \u06a9\u0627\u0631 \u0628\u0627 \u0645\u0648\u0627\u062f \u0637\u0628\u06cc\u0639\u06cc", "\u0647\u0646\u0631\u0647\u0627\u06cc \u062a\u0632\u0626\u06cc\u0646\u06cc \u0648 \u06a9\u0627\u0631\u0628\u0631\u062f \u0633\u0646\u062a\u06cc", "\u0647\u0646\u0631\u0647\u0627\u06cc \u0686\u0648\u0628\u06cc\u060c \u0645\u0646\u0628\u062a\u200c\u06a9\u0627\u0631\u06cc\u060c \u0645\u0639\u0631\u0642\u200c\u06a9\u0627\u0631\u06cc \u0648 \u062e\u0631\u0627\u0637\u06cc", "\u0647\u0646\u0631\u0647\u0627\u06cc \u0628\u0648\u0645\u06cc \u0648 \u0645\u0646\u0637\u0642\u0647\u200c\u0627\u06cc"]'
+          data-search="دپارتمان صنایع‌دستی و هنرهای سنتی Handicrafts &amp; Traditional Arts Department سفال‌گری و سرامیک سنتی گلیم، جاجیم و دست‌بافته‌های بومی خاتم‌کاری قلم‌زنی، میناکاری و مشبک‌کاری فلز حصیربافی و بافت الیاف طبیعی شیشه‌گری و آبگینه فلزکاری و هنرهای سنتی مرتبط با فلز رودوزی‌ها و دوخت‌های سنتی هنرهای سنگی و کار با مواد طبیعی هنرهای تزئینی و کاربرد سنتی هنرهای چوبی، منبت‌کاری، معرق‌کاری و خراطی هنرهای بومی و منطقه‌ای"
+          style="--dept-accent: #00A99B;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">07</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Handicrafts &amp; Traditional Arts Department</span>
+            
+            <span class="dept-spec-count">12 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان زیبایی و آرایش"
+          data-title="Beauty &amp; Makeup Department"
+          data-num="08"
+          data-specs='["\u0622\u0631\u0627\u06cc\u0634 \u0648 \u0645\u06cc\u06a9\u0627\u067e", "\u06af\u0631\u06cc\u0645 \u0648 \u0686\u0647\u0631\u0647\u200c\u067e\u0631\u062f\u0627\u0632\u06cc \u0632\u06cc\u0628\u0627\u06cc\u06cc", "\u0622\u0631\u0627\u06cc\u0634 \u0648 \u067e\u06cc\u0631\u0627\u06cc\u0634 \u0645\u0648", "\u0631\u0646\u06af\u060c \u0645\u0634 \u0648 \u062a\u06a9\u0646\u06cc\u06a9\u200c\u0647\u0627\u06cc \u062a\u062e\u0635\u0635\u06cc \u0645\u0648", "\u0634\u06cc\u0646\u06cc\u0648\u0646 \u0648 \u0628\u0627\u0641\u062a \u0645\u0648", "\u0645\u0631\u0627\u0642\u0628\u062a \u0648 \u0627\u062d\u06cc\u0627\u06cc \u0645\u0648", "\u0646\u0627\u062e\u0646 \u0648 \u0637\u0631\u0627\u062d\u06cc \u0646\u0627\u062e\u0646", "\u0645\u0631\u0627\u0642\u0628\u062a\u200c\u0647\u0627\u06cc \u067e\u0648\u0633\u062a \u0648 \u0632\u06cc\u0628\u0627\u06cc\u06cc", "\u067e\u0627\u06a9\u200c\u0633\u0627\u0632\u06cc \u0648 \u0641\u06cc\u0634\u06cc\u0627\u0644 \u067e\u0648\u0633\u062a", "\u0645\u0698\u0647 \u0648 \u0627\u0628\u0631\u0648", "\u062a\u0627\u062a\u0648 \u0648 \u0645\u06cc\u06a9\u0631\u0648\u067e\u06cc\u06af\u0645\u0646\u062a\u06cc\u0634\u0646 \u0632\u06cc\u0628\u0627\u06cc\u06cc", "\u0645\u0627\u0633\u0627\u0698 \u0648 \u0645\u0631\u0627\u0642\u0628\u062a\u200c\u0647\u0627\u06cc \u0632\u06cc\u0628\u0627\u06cc\u06cc", "\u0637\u0631\u0627\u062d\u06cc \u0648 \u0627\u062c\u0631\u0627\u06cc \u062e\u062f\u0645\u0627\u062a \u0639\u0631\u0648\u0633", "\u0633\u0627\u062e\u062a \u0648 \u0637\u0631\u0627\u062d\u06cc \u0645\u062d\u0635\u0648\u0644\u0627\u062a \u0622\u0631\u0627\u06cc\u0634\u06cc \u0648 \u0628\u0647\u062f\u0627\u0634\u062a\u06cc", "\u0633\u0627\u06cc\u0631 \u062a\u062e\u0635\u0635\u200c\u0647\u0627\u06cc \u0635\u0646\u0639\u062a \u0632\u06cc\u0628\u0627\u06cc\u06cc"]'
+          data-search="دپارتمان زیبایی و آرایش Beauty &amp; Makeup Department آرایش و میکاپ گریم و چهره‌پردازی زیبایی آرایش و پیرایش مو رنگ، مش و تکنیک‌های تخصصی مو شینیون و بافت مو مراقبت و احیای مو ناخن و طراحی ناخن مراقبت‌های پوست و زیبایی پاک‌سازی و فیشیال پوست مژه و ابرو تاتو و میکروپیگمنتیشن زیبایی ماساژ و مراقبت‌های زیبایی طراحی و اجرای خدمات عروس ساخت و طراحی محصولات آرایشی و بهداشتی سایر تخصص‌های صنعت زیبایی"
+          style="--dept-accent: #C5A572;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">08</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Beauty &amp; Makeup Department</span>
+            
+            <span class="dept-spec-count">15 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان شعر و ادبیات"
+          data-title="Poetry &amp; Literature Department"
+          data-num="09"
+          data-specs='["\u0634\u0639\u0631 \u0648 \u0634\u0627\u0639\u0631\u06cc", "\u0646\u0648\u06cc\u0633\u0646\u062f\u06af\u06cc \u0648 \u0622\u062b\u0627\u0631 \u0627\u062f\u0628\u06cc", "\u062f\u0627\u0633\u062a\u0627\u0646\u200c\u0646\u0648\u06cc\u0633 \u0648 \u0631\u0645\u0627\u0646", "\u0627\u062f\u0628\u06cc\u0627\u062a \u06a9\u0648\u062f\u06a9 \u0648 \u0646\u0648\u062c\u0648\u0627\u0646", "\u0627\u062f\u0628\u06cc\u0627\u062a \u06a9\u0644\u0627\u0633\u06cc\u06a9 \u0648 \u0645\u0639\u0627\u0635\u0631", "\u062a\u0631\u062c\u0645\u0647 \u0627\u062f\u0628\u06cc", "\u0646\u0642\u062f \u0648 \u067e\u0698\u0648\u0647\u0634 \u0627\u062f\u0628\u06cc", "\u0634\u0627\u0647\u0646\u0627\u0645\u0647 \u0648 \u0627\u062f\u0628\u06cc\u0627\u062a \u062d\u0645\u0627\u0633\u06cc", "\u0627\u062f\u0628\u06cc\u0627\u062a \u0627\u0633\u0637\u0648\u0631\u0647\u200c\u0627\u06cc \u0648 \u062f\u0627\u0633\u062a\u0627\u0646\u200c\u0647\u0627\u06cc \u06a9\u0647\u0646", "\u0646\u0642\u0627\u0644\u06cc \u0648 \u0634\u0627\u0647\u0646\u0627\u0645\u0647\u200c\u062e\u0648\u0627\u0646\u06cc", "\u0633\u0627\u06cc\u0631 \u062d\u0648\u0632\u0647\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0634\u0639\u0631 \u0648 \u0627\u062f\u0628\u06cc\u0627\u062a"]'
+          data-search="دپارتمان شعر و ادبیات Poetry &amp; Literature Department شعر و شاعری نویسندگی و آثار ادبی داستان‌نویس و رمان ادبیات کودک و نوجوان ادبیات کلاسیک و معاصر ترجمه ادبی نقد و پژوهش ادبی شاهنامه و ادبیات حماسی ادبیات اسطوره‌ای و داستان‌های کهن نقالی و شاهنامه‌خوانی سایر حوزه‌های مرتبط با شعر و ادبیات"
+          style="--dept-accent: #2F6F68;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">09</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Poetry &amp; Literature Department</span>
+            
+            <span class="dept-spec-count">11 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان مد و لباس"
+          data-title="Fashion &amp; Clothing Department"
+          data-num="10"
+          data-specs='["\u0637\u0631\u0627\u062d \u0644\u0628\u0627\u0633", "\u0637\u0631\u0627\u062d \u0648 \u062a\u0648\u0644\u06cc\u062f \u067e\u0648\u0634\u0627\u06a9", "\u0627\u0633\u062a\u0627\u06cc\u0644\u06cc\u0646\u06af \u0648 \u0637\u0631\u0627\u062d\u06cc \u067e\u0648\u0634\u0634", "\u0637\u0631\u0627\u062d \u067e\u0627\u0631\u0686\u0647 \u0648 \u0628\u0627\u0641\u062a", "\u062f\u0648\u062e\u062a\u200c\u0647\u0627 \u0648 \u0647\u0646\u0631\u0647\u0627\u06cc \u062a\u0632\u0626\u06cc\u0646\u06cc \u0644\u0628\u0627\u0633", "\u0644\u0628\u0627\u0633 \u0633\u0646\u062a\u06cc \u0648 \u0627\u0642\u0648\u0627\u0645 \u0627\u06cc\u0631\u0627\u0646\u06cc", "\u0644\u0628\u0627\u0633 \u0645\u062c\u0644\u0633\u06cc \u0648 \u0639\u0631\u0648\u0633", "\u0644\u0628\u0627\u0633 \u0648\u0631\u0632\u0634\u06cc", "\u062e\u06cc\u0627\u0637\u06cc \u0648 \u062f\u0648\u062e\u062a", "\u0627\u0644\u06af\u0648\u0633\u0627\u0632\u06cc \u0648 \u0628\u0631\u0634", "\u0633\u0627\u06cc\u0631 \u062d\u0648\u0632\u0647\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0645\u062f \u0648 \u0644\u0628\u0627\u0633"]'
+          data-search="دپارتمان مد و لباس Fashion &amp; Clothing Department طراح لباس طراح و تولید پوشاک استایلینگ و طراحی پوشش طراح پارچه و بافت دوخت‌ها و هنرهای تزئینی لباس لباس سنتی و اقوام ایرانی لباس مجلسی و عروس لباس ورزشی خیاطی و دوخت الگوسازی و برش سایر حوزه‌های مرتبط با مد و لباس"
+          style="--dept-accent: #00A99B;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">10</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Fashion &amp; Clothing Department</span>
+            
+            <span class="dept-spec-count">11 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان مدیریت، آموزش و فعالیت‌های هنری"
+          data-title="Arts Management, Education &amp; Activities Department"
+          data-num="11"
+          data-specs='["\u0645\u062f\u06cc\u0631\u06cc\u062a \u0648 \u0627\u062f\u0627\u0631\u0647 \u0645\u062c\u0645\u0648\u0639\u0647\u200c\u0647\u0627\u06cc \u0647\u0646\u0631\u06cc", "\u0645\u062f\u06cc\u0631\u06cc\u062a \u06af\u0627\u0644\u0631\u06cc\u200c\u0647\u0627\u06cc \u0647\u0646\u0631\u06cc", "\u0628\u0631\u06af\u0632\u0627\u0631\u06cc \u0646\u0645\u0627\u06cc\u0634\u06af\u0627\u0647\u200c\u0647\u0627 \u0648 \u0628\u0631\u0646\u0627\u0645\u0647\u200c\u0647\u0627\u06cc \u0647\u0646\u0631\u06cc", "\u06a9\u0627\u0631\u0634\u0646\u0627\u0633 \u0627\u0631\u062a\u0628\u0627\u0637\u0627\u062a", "\u067e\u0698\u0648\u0647\u0634 \u0648 \u0645\u0637\u0627\u0644\u0639\u0627\u062a \u0647\u0646\u0631\u06cc", "\u0622\u0645\u0648\u0632\u0634 \u0648 \u062a\u062f\u0631\u06cc\u0633 \u0647\u0646\u0631", "\u0628\u0631\u0646\u0627\u0645\u0647\u200c\u0631\u06cc\u0632\u06cc \u0648 \u062a\u0648\u0633\u0639\u0647 \u0641\u0639\u0627\u0644\u06cc\u062a\u200c\u0647\u0627\u06cc \u0647\u0646\u0631\u06cc", "\u06a9\u06cc\u0648\u0631\u06cc\u062a\u0648\u0631\u06cc \u0648 \u0646\u0645\u0627\u06cc\u0634\u06af\u0627\u0647\u200c\u06af\u0631\u062f\u0627\u0646\u06cc", "\u0628\u0631\u06af\u0632\u0627\u0631\u06cc \u062c\u0634\u0646\u0648\u0627\u0631\u0647\u200c\u0647\u0627 \u0648 \u0631\u0648\u06cc\u062f\u0627\u062f\u0647\u0627\u06cc \u0647\u0646\u0631\u06cc", "\u0645\u0646\u062a\u0642\u062f \u0648 \u062a\u062d\u0644\u06cc\u0644\u200c\u06af\u0631 \u0641\u0631\u0647\u0646\u06af\u06cc", "\u06a9\u0627\u0631\u0634\u0646\u0627\u0633 \u062d\u0642\u0648\u0642 \u0647\u0646\u0631 \u0648 \u06a9\u067e\u06cc\u200c\u0631\u0627\u06cc\u062a", "\u0633\u0627\u06cc\u0631 \u0641\u0639\u0627\u0644\u06cc\u062a\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0647\u0646\u0631"]'
+          data-search="دپارتمان مدیریت، آموزش و فعالیت‌های هنری Arts Management, Education &amp; Activities Department مدیریت و اداره مجموعه‌های هنری مدیریت گالری‌های هنری برگزاری نمایشگاه‌ها و برنامه‌های هنری کارشناس ارتباطات پژوهش و مطالعات هنری آموزش و تدریس هنر برنامه‌ریزی و توسعه فعالیت‌های هنری کیوریتوری و نمایشگاه‌گردانی برگزاری جشنواره‌ها و رویدادهای هنری منتقد و تحلیل‌گر فرهنگی کارشناس حقوق هنر و کپی‌رایت سایر فعالیت‌های مرتبط با هنر"
+          style="--dept-accent: #C5A572;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">11</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Arts Management, Education &amp; Activities Department</span>
+            
+            <span class="dept-spec-count">12 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان ارتباطات، رسانه و روابط عمومی"
+          data-title="Communications, Media &amp; PR Department"
+          data-num="12"
+          data-specs='["\u062e\u0628\u0631\u0646\u06af\u0627\u0631\u06cc", "\u06af\u0632\u0627\u0631\u0634\u06af\u0631\u06cc", "\u0631\u0648\u0627\u0628\u0637 \u0639\u0645\u0648\u0645\u06cc", "\u0627\u0631\u062a\u0628\u0627\u0637\u0627\u062a \u0648 \u0627\u0637\u0644\u0627\u0639\u200c\u0631\u0633\u0627\u0646\u06cc", "\u0641\u0639\u0627\u0644\u06cc\u062a\u200c\u0647\u0627\u06cc \u0631\u0633\u0627\u0646\u0647\u200c\u0627\u06cc", "\u0645\u0635\u0627\u062d\u0628\u0647 \u0648 \u06af\u0641\u062a\u200c\u0648\u06af\u0648", "\u062a\u0648\u0644\u06cc\u062f \u0645\u062d\u062a\u0648\u0627\u06cc \u0631\u0633\u0627\u0646\u0647\u200c\u0627\u06cc", "\u0639\u06a9\u0627\u0633\u06cc \u062e\u0628\u0631\u06cc", "\u062a\u0635\u0648\u06cc\u0631\u0628\u0631\u062f\u0627\u0631\u06cc \u062e\u0628\u0631\u06cc", "\u0633\u0627\u06cc\u0631 \u062d\u0648\u0632\u0647\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637"]'
+          data-search="دپارتمان ارتباطات، رسانه و روابط عمومی Communications, Media &amp; PR Department خبرنگاری گزارشگری روابط عمومی ارتباطات و اطلاع‌رسانی فعالیت‌های رسانه‌ای مصاحبه و گفت‌وگو تولید محتوای رسانه‌ای عکاسی خبری تصویربرداری خبری سایر حوزه‌های مرتبط"
+          style="--dept-accent: #2F6F68;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">12</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Communications, Media &amp; PR Department</span>
+            
+            <span class="dept-spec-count">10 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان مجریان"
+          data-title="Presenters Department"
+          data-num="13"
+          data-specs='["\u0627\u062c\u0631\u0627\u06cc \u062a\u0644\u0648\u06cc\u0632\u06cc\u0648\u0646\u06cc \u0648 \u0631\u0627\u062f\u06cc\u0648\u06cc\u06cc", "\u0627\u062c\u0631\u0627\u06cc \u0645\u0631\u0627\u0633\u0645 \u0648 \u0647\u0645\u0627\u06cc\u0634\u200c\u0647\u0627", "\u0627\u062c\u0631\u0627\u06cc \u0628\u0631\u0646\u0627\u0645\u0647 \u0632\u0646\u062f\u0647", "\u0627\u062c\u0631\u0627\u06cc \u0631\u0648\u06cc\u062f\u0627\u062f\u0647\u0627\u06cc \u0641\u0631\u0647\u0646\u06af\u06cc\u060c \u0647\u0646\u0631\u06cc \u0648 \u0648\u0631\u0632\u0634\u06cc", "\u0627\u062c\u0631\u0627\u06cc \u0628\u0631\u0646\u0627\u0645\u0647\u200c\u0647\u0627\u06cc \u0627\u06cc\u0646\u062a\u0631\u0646\u062a\u06cc \u0648 \u0641\u0636\u0627\u06cc \u0645\u062c\u0627\u0632\u06cc", "\u0627\u062c\u0631\u0627\u06cc \u06a9\u0648\u062f\u06a9 \u0648 \u0646\u0648\u062c\u0648\u0627\u0646", "\u06af\u0648\u06cc\u0646\u062f\u06af\u06cc \u0648 \u0641\u0646 \u0628\u06cc\u0627\u0646", "\u0633\u0627\u06cc\u0631 \u062d\u0648\u0632\u0647\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0627\u062c\u0631\u0627 \u0648 \u0645\u062c\u0631\u06cc\u200c\u06af\u0631\u06cc"]'
+          data-search="دپارتمان مجریان Presenters Department اجرای تلویزیونی و رادیویی اجرای مراسم و همایش‌ها اجرای برنامه زنده اجرای رویدادهای فرهنگی، هنری و ورزشی اجرای برنامه‌های اینترنتی و فضای مجازی اجرای کودک و نوجوان گویندگی و فن بیان سایر حوزه‌های مرتبط با اجرا و مجری‌گری"
+          style="--dept-accent: #00A99B;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">13</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Presenters Department</span>
+            
+            <span class="dept-spec-count">8 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان هنرهای چرمی"
+          data-title="Leather Arts Department"
+          data-num="14"
+          data-specs='["\u0637\u0631\u0627\u062d\u06cc \u0645\u062d\u0635\u0648\u0644\u0627\u062a \u0686\u0631\u0645\u06cc", "\u0686\u0631\u0645\u200c\u062f\u0648\u0632\u06cc \u062f\u0633\u062a\u200c\u062f\u0648\u0632", "\u062f\u0648\u062e\u062a \u06a9\u06cc\u0641 \u0648 \u06a9\u0641\u0634 \u0686\u0631\u0645\u06cc", "\u0633\u0627\u062e\u062a \u0645\u062d\u0635\u0648\u0644\u0627\u062a \u0686\u0631\u0645\u06cc \u062f\u0633\u062a\u200c\u0633\u0627\u0632", "\u062d\u06a9\u0627\u06a9\u06cc \u0648 \u0646\u0642\u0627\u0634\u06cc \u0631\u0648\u06cc \u0686\u0631\u0645", "\u0645\u0639\u0631\u0642\u200c\u06a9\u0627\u0631\u06cc \u0648 \u0645\u0646\u0628\u062a\u200c\u06a9\u0627\u0631\u06cc \u0686\u0631\u0645", "\u067e\u0631\u062f\u0627\u062e\u062a \u0648 \u0622\u0645\u0627\u062f\u0647\u200c\u0633\u0627\u0632\u06cc \u0686\u0631\u0645", "\u0633\u0631\u0627\u062c\u06cc \u0648 \u0632\u06cc\u0646\u200c\u0633\u0627\u0632\u06cc", "\u0633\u0627\u062e\u062a \u0627\u06a9\u0633\u0633\u0648\u0631\u06cc \u0648 \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u0686\u0631\u0645\u06cc", "\u0633\u0627\u06cc\u0631 \u0647\u0646\u0631\u0647\u0627 \u0648 \u062a\u062e\u0635\u0635\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u0686\u0631\u0645"]'
+          data-search="دپارتمان هنرهای چرمی Leather Arts Department طراحی محصولات چرمی چرم‌دوزی دست‌دوز دوخت کیف و کفش چرمی ساخت محصولات چرمی دست‌ساز حکاکی و نقاشی روی چرم معرق‌کاری و منبت‌کاری چرم پرداخت و آماده‌سازی چرم سراجی و زین‌سازی ساخت اکسسوری و مصنوعات چرمی سایر هنرها و تخصص‌های مرتبط با چرم"
+          style="--dept-accent: #C5A572;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">14</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Leather Arts Department</span>
+            
+            <span class="dept-spec-count">10 specialties</span>
+            
+          </span>
+        </button>
+        
+        
+        
+        <button
+          type="button"
+          class="dept-card fade-up"
+          data-name="دپارتمان فرش"
+          data-title="Carpet Department"
+          data-num="15"
+          data-specs='["\u0637\u0631\u0627\u062d\u06cc \u0646\u0642\u0634\u0647 \u0641\u0631\u0634 \u0648 \u0642\u0627\u0644\u06cc", "\u0637\u0631\u0627\u062d\u06cc \u0646\u0642\u0648\u0634 \u0648 \u0637\u0631\u062d\u200c\u0647\u0627\u06cc \u0633\u0646\u062a\u06cc \u0641\u0631\u0634", "\u0628\u0627\u0641\u062a \u0641\u0631\u0634 \u062f\u0633\u062a\u0628\u0627\u0641\u062a", "\u0628\u0627\u0641\u062a \u0641\u0631\u0634 \u0645\u0627\u0634\u06cc\u0646\u06cc", "\u0628\u0627\u0641\u062a \u0641\u0631\u0634\u200c\u0647\u0627\u06cc \u0639\u0634\u0627\u06cc\u0631\u06cc", "\u0628\u0627\u0641\u062a \u0641\u0631\u0634\u200c\u0647\u0627\u06cc \u0631\u0648\u0633\u062a\u0627\u06cc\u06cc", "\u0628\u0627\u0641\u062a \u0641\u0631\u0634\u200c\u0647\u0627\u06cc \u0634\u0647\u0631\u06cc \u0648 \u0646\u0641\u06cc\u0633", "\u0686\u0644\u0647\u200c\u06a9\u0634\u06cc \u0648 \u0622\u0645\u0627\u062f\u0647\u200c\u0633\u0627\u0632\u06cc \u062f\u0627\u0631 \u0642\u0627\u0644\u06cc", "\u0631\u06cc\u0633\u0646\u062f\u06af\u06cc \u0648 \u0622\u0645\u0627\u062f\u0647\u200c\u0633\u0627\u0632\u06cc \u0646\u062e", "\u0631\u0646\u06af\u0631\u0632\u06cc \u0627\u0644\u06cc\u0627\u0641 \u0648 \u0646\u062e \u0641\u0631\u0634", "\u067e\u0648\u062f\u06a9\u0634\u06cc \u0648 \u06af\u0631\u0647\u200c\u0632\u0646\u06cc", "\u067e\u0631\u062f\u0627\u062e\u062a \u0648 \u067e\u0631\u062f\u0627\u062e\u062a\u200c\u06a9\u0627\u0631\u06cc \u0641\u0631\u0634", "\u0634\u06cc\u0631\u0627\u0632\u0647\u200c\u062f\u0648\u0632\u06cc \u0648 \u062a\u06a9\u0645\u06cc\u0644 \u0641\u0631\u0634", "\u0631\u0641\u0648\u06af\u0631\u06cc \u0648 \u0645\u0631\u0645\u062a \u0641\u0631\u0634", "\u0633\u0627\u06cc\u0631 \u0641\u0639\u0627\u0644\u06cc\u062a\u200c\u0647\u0627 \u0648 \u062a\u062e\u0635\u0635\u200c\u0647\u0627\u06cc \u0645\u0631\u062a\u0628\u0637 \u0628\u0627 \u062a\u0648\u0644\u06cc\u062f \u0641\u0631\u0634"]'
+          data-search="دپارتمان فرش Carpet Department طراحی نقشه فرش و قالی طراحی نقوش و طرح‌های سنتی فرش بافت فرش دستبافت بافت فرش ماشینی بافت فرش‌های عشایری بافت فرش‌های روستایی بافت فرش‌های شهری و نفیس چله‌کشی و آماده‌سازی دار قالی ریسندگی و آماده‌سازی نخ رنگرزی الیاف و نخ فرش پودکشی و گره‌زنی پرداخت و پرداخت‌کاری فرش شیرازه‌دوزی و تکمیل فرش رفوگری و مرمت فرش سایر فعالیت‌ها و تخصص‌های مرتبط با تولید فرش"
+          style="--dept-accent: #2F6F68;"
+          aria-haspopup="dialog"
+        >
+          <span class="dept-mark" aria-hidden="true"></span>
+          <span class="dept-head-main">
+            <span class="dept-card-top">
+              <span class="dept-num">15</span>
+              <span class="dept-open-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </span>
+            <span class="dept-title">Carpet Department</span>
+            
+            <span class="dept-spec-count">15 specialties</span>
+            
+          </span>
+        </button>
+        
+      </div>
+      <p class="dept-empty" id="deptEmpty" hidden>No department matched your search.</p>
+
+      
+      <div id="deptPanel" class="dept-panel" hidden aria-hidden="true">
+        <div class="dept-panel-backdrop" data-dept-close></div>
+        <div class="dept-panel-dialog" role="dialog" aria-modal="true" aria-labelledby="deptPanelTitle">
+          <div class="dept-panel-glass">
+            <button type="button" class="dept-panel-close" data-dept-close aria-label="Close">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+            <header class="dept-panel-header">
+              <span class="dept-panel-num" id="deptPanelNum">01</span>
+              <h3 class="dept-panel-title" id="deptPanelTitle">Departments</h3>
+              <p class="dept-panel-sub" id="deptPanelSub"></p>
+            </header>
+            <div class="dept-panel-divider" aria-hidden="true"></div>
+            <div class="dept-panel-body">
+              <ul class="dept-panel-list" id="deptPanelList"></ul>
+              <p class="dept-panel-empty" id="deptPanelEmpty" hidden>Specialties for this department will be added soon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 lg:py-20 relative overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <div class="absolute -top-16 left-1/3 w-72 h-72 rounded-full opacity-15" style="background:radial-gradient(circle,#C5A572,transparent 70%);"></div>
+      <div class="absolute bottom-0 right-1/4 w-56 h-56 rounded-full opacity-10" style="background:radial-gradient(circle,#00A99B,transparent 70%);"></div>
+    </div>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-10 fade-up section-heading">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2">Contact Us</h2>
+        <p class="text-white/55 text-sm max-w-md mx-auto">Reach us through the channels below</p>
+      </div>
+
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+      <div class="fade-up contact-grid">
+        
+        <a href="tel:021-12345678" class="contact-chip">
+          <span class="contact-chip-icon" style="background:rgba(0,169,155,0.25);">
+            <svg width="18" height="18" fill="none" stroke="#7ee0d8" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </span>
+          <span class="contact-chip-body">
+            <span class="contact-chip-label">Phone</span>
+            <span class="contact-chip-value" dir="ltr">021-12345678</span>
+          </span>
+        </a>
+        
+
+        
+        <a href="mailto:info@mehrafarin.ir" class="contact-chip">
+          <span class="contact-chip-icon" style="background:rgba(197,165,114,0.25);">
+            <svg width="18" height="18" fill="none" stroke="#e0c99a" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </span>
+          <span class="contact-chip-body">
+            <span class="contact-chip-label">Email</span>
+            <span class="contact-chip-value" dir="ltr">info@mehrafarin.ir</span>
+          </span>
+        </a>
+        
+
+        
+        <a href="https://www.instagram.com/mehrafarinartists" target="_blank" rel="noopener" class="contact-chip">
+          <span class="contact-chip-icon" style="background:rgba(225,48,108,0.2);">
+            <svg width="18" height="18" fill="none" stroke="#f472b6" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="#f472b6"/></svg>
+          </span>
+          <span class="contact-chip-body">
+            <span class="contact-chip-label">Instagram</span>
+            <span class="contact-chip-value" dir="ltr">mehrafarinartists</span>
+          </span>
+        </a>
+        
+
+        
+        <a href="https://t.me/mehrafarin" target="_blank" rel="noopener" class="contact-chip">
+          <span class="contact-chip-icon" style="background:rgba(38,166,218,0.2);">
+            <svg width="18" height="18" fill="none" stroke="#7dd3fc" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </span>
+          <span class="contact-chip-body">
+            <span class="contact-chip-label">Telegram</span>
+            <span class="contact-chip-value" dir="ltr">mehrafarin</span>
+          </span>
+        </a>
+        
+
+        
+
+        
+
+        
+      </div>
+
+      
+
+      
+
+      
+      <div class="fade-up mt-10 text-center">
+        <blockquote class="text-base sm:text-lg font-medium italic text-white/80 max-w-2xl mx-auto leading-relaxed">«Art is a shared human language; with empathy and cooperation we can build a brighter future for art, artists and society.»</blockquote>
+      </div>
+      
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="py-10 footer-bg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="footer-grid">
+        <div class="footer-partners-block">
+          <h3 class="footer-partners-title">Partners &amp; collaborators</h3>
+          <div class="footer-partners-list">
+            
+              
+              
+              <div class="footer-partner-item">
+              
+                
+                <div class="footer-partner-logo">
+                  <img loading="lazy" src="../static/images/partners/national-flow.jpeg" alt="National Movement of Faces &amp; Notable Figures of a Strong Iran" />
+                </div>
+                
+                <div class="footer-partner-name">National Movement of Faces &amp; Notable Figures of a Strong Iran</div>
+              
+              </div>
+              
+              
+            
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="لینک‌های سریع">
+          <a href="#about">About</a>
+          <a href="#board">Board</a>
+          <a href="#services">Executive Arms</a>
+          <a href="#departments">Departments</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <div class="footer-rights">
+          <p class="footer-rights-text">All material and intellectual rights belong to Haft Rokh Trade &amp; Technology Development Co. · 2026</p>
+          <img loading="lazy" src="../static/images/arms/haftrokh-company.jpg" alt="هفت رخ" class="footer-rights-logo" />
+        </div>
+        
+        
+        <div class="footer-enamad" id="footerEnamad">
+          
+            <div class="footer-enamad-placeholder" title="جای اینماد — از پنل ادمین تنظیم کنید">
+              <span>eNamad</span>
+            </div>
+          
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Main JS -->
+  <script src="../static/js/main.js" defer></script>
+  
+<script src="../static/js/hero-sphere.js" defer></script>
+
+</body>
+</html>
